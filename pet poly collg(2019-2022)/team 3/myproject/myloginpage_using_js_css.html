@@ -1,0 +1,91 @@
+<html>
+<head>
+	<title>My Login page using java and html</title>
+	<link rel="stylesheet" href="mycss/mystyle.css" type="text/css"/>
+	
+	<script>
+		function checkMobile()
+		{
+		var mob=document.getElementById("mob_no").value;
+		var mobcode=document.getElementById("code").value;
+		if(mob=="")
+			document.getElementById("msg").innerHTML="mobile number required";
+		else 
+			if (mobcode=="")
+			document.getElementById("msg").innerHTML="country code is required";
+			else
+			document.getElementById("msg").innerHTML="mobile number validated";
+		}
+		function isNumber(e)
+		{
+		var key=e.keyCode;
+		if(key>=48 && key<=57) return true;
+		else return false;
+		}
+	</script>
+</head>
+<body>
+
+
+	<center><div class="divStyle">
+		<h2>YOUR DETAILS</h2>
+		<div class="subhead">
+Enter your details below to sign up for the 2020 Blood Donation Challenge.<br>
+	<form>
+		<input type="text" name="fname" class="form-control" placeholder="First Name"/>
+		<input type="text" name="lname" class="form-control" placeholder="Last Name"/>
+		<input type="text" name="email" class="form-control" placeholder="Email Address"/>
+		
+		<select id="code" class="form-ctrl" >
+		<option value="">country code</option>
+		<option value="91">+91</option>
+		<option value="966">+966</option>
+		<option value="61">+61</option>
+		<option value="93">+93</option>
+		<option value="1">+1</option>
+		<option value="44">+44</option>
+	</select>
+	
+	<input type="text" id="mob_no" maxlength="10" class="form-ctrl" placeholder="Phone Number" onkeypress="return isNumber(event)">
+	<br><br>
+		<span id="msg"></span>
+		
+		<select name="age" class="Age-Group">
+			<option value="">Age Group</option>
+			<option value="10-20">10-20</option>
+			<option value="20-30">20-30</option>
+			<option value="30-40">30-40</option>
+			<option value="40-50">40-50</option>
+		</select>
+		
+		<div class="location">
+			<h2>Location</h2>
+		
+		<input type="text" name="city" class="form-control" placeholder="City"/>
+		<select name="cty" class="form-ctrl">
+			<option value="">State</option>
+			<option value="Tamil Nadu">Tamil Nadu</option>
+			<option value="Kerela">Kerela</option>
+			<option value="Andhra">Andhra</option>
+			<option value="karnataka">karnataka</option>
+		</select>
+		<input type="text" name="zip" class="form-ctrl" placeholder="ZIP Code"/>
+			<select name="cty" class="form-control">
+			<option value="">Country</option>
+			<option value="India">India</option>
+			<option value="Australia">Australia</option>
+			<option value="Srilanka">Srilanka</option>
+			<option value="Pakistan">Pakistan</option>
+		</select>
+		
+				<div class="login">
+			<h2>Login</h2>
+			
+		<input type="text" name="Username" class="form-control" placeholder="Username"/>
+		<input type="text" name="Password" class="form-control" placeholder="Password"/>
+		<button type="button" class="form-control btn-color" onclick="checkMobile()" value="SUBMIT">Submit</button>
+	</form>
+	</form>
+	</div></center>
+</body>
+</html>

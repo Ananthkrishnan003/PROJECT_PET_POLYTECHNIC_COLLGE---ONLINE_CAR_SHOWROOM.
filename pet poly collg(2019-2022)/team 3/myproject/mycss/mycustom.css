@@ -1,0 +1,127 @@
+body
+{
+	margin:0px;
+	padding:0px;
+}
+.navbar
+{
+		background-color:black;
+		padding:20px;
+		height:100px;
+		color:white;
+}
+.navbar-logo
+{
+	float:left;
+}
+.navbar-menu-left
+{
+	float:left;
+}
+.navbar-menu-right
+{
+	float:right;
+}
+.menustyle li
+{
+		float:left;
+		list-style:none;
+		padding:20px;
+		font-family:Arial;
+		font-size:22px;
+		
+}
+.menustyle li:hover
+{
+	background-color:orange;
+}
+.news
+{
+	font-size:35px;
+	color:#161718;
+	font-weight:bold;
+	font-family:Arial;
+	margin-left:150px;
+	margin-top:50px;
+	margin-bottom:-40px;
+}
+.urus
+{
+	font-size:62px;
+	color:#161718;
+	font-weight:bold;
+	font-family:Arial;
+	margin-left:150px;
+	margin-bottom:-70px;
+}
+.experience
+{
+	font-size:62px;
+	color:#161718;
+	font-weight:bold;
+	font-family:Arial;
+	margin-left:150px;
+}
+.background
+{
+	margin-left:150px;
+	margin-bottom:-40px;
+}
+.paragraph-1
+{
+	font-size:22px;
+	color:#161718;
+	font-weight:bold;
+	font-family:Arial;
+	margin-left:300px;
+	
+}
+.paragraph-2
+{
+	font-size:22px;
+	color:#161718;
+	font-weight:bold;
+	font-family:Arial;
+	margin-left:300px;
+	
+}
+.paragraph-3
+{
+	font-size:22px;
+	color:#161718;
+	font-weight:bold;
+	font-family:Arial;
+	margin-left:300px;
+	
+}
+.footer
+	{
+		background-color:black;
+		height:100px;
+		color:white;
+		padding:20px;
+	}
+	.menu-left
+	{
+		float:left;
+		margin-left:-50px;
+	}
+	.menu-right
+	{
+		float:right;
+		padding:-30px;
+		icon:35px;
+	}
+	.footerstyle li
+	{
+		float:left;
+		list-style:none;
+		padding:20px;
+		font-family:Arial;
+		font-size:15px;
+	
+	}
+	.footerstyle li:hover
+{
+	background-color:orange;
+}
